@@ -1,0 +1,13 @@
+--- HOW TO USE IT ----
+
+OUTER STYLE :
+@font-face {
+  font-family: 'MyCustomFont'; /* Any name you choose */
+  src: url('fonts/MyFont.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+INNER (BODY OR *)
+
+font-family: 'MyCustomFont', sans-serif;
